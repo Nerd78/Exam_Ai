@@ -1,0 +1,68 @@
+{
+  "id": "c9481881-3b8e-44f4-88e4-c526a03cfd81",
+  "config": {
+    "paper_name": "Test Paper",
+    "total_questions": 5,
+    "total_marks": 15,
+    "duration_minutes": 30,
+    "passing_marks": 7
+  },
+  "questions": [
+    {
+      "id": "70e34f91-b60b-42a8-8096-f0b6978693c4",
+      "question_text": "What is the role of Curae in the document provided?",
+      "question_type": "long_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "expected_answer": "Curae plays a crucial role in the document as it is mentioned multiple times and has several important functions such as being a faucibus orci luctus et ultrices posuere cubilia. It also helps to position other elements in the document, such as Morbi lacinia molestie dui.",
+      "topic": "general knowledge",
+      "options": [],
+      "metadata": {
+        "key_points": [
+          "Curae's role in positioning other elements",
+          "Importance of Curae"
+        ]
+      }
+    },
+    {
+      "id": "18f19807-68aa-47b9-bd49-fdf237e3b75e",
+      "question_text": "What is the main topic discussed in the provided document?",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "expected_answer": "The main topic discussed in the document is not clearly stated.",
+      "topic": "science",
+      "options": [],
+      "metadata": {}
+    },
+    {
+      "id": "5ba086c2-fc3c-4d68-8592-c4ee2277300b",
+      "question_text": "What are some key points mentioned in the provided document?",
+      "question_type": "long_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "expected_answer": "The document mentions that ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Morbi lacinia molestie dui. Praesent blandit dolor. Sed non quam. In vel mi sit amet augue congue elementum. Morbido in ipsum sit amet pede facilisis laoreet.",
+      "topic": "science",
+      "options": [],
+      "metadata": {
+        "key_points": [
+          "Curae; Morbi lacinia molestie dui",
+          "Praesent blandit dolor"
+        ]
+      }
+    },
+    {
+      "id": "b92ad5e5-2264-4817-a8a7-04215aac34e2",
+      "question_text": "What is the main idea conveyed in the provided document?",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "expected_answer": "The main idea conveyed in the provided document is not clear.",
+      "topic": "science",
+      "options": [],
+      "metadata": {}
+    }
+  ],
+  "created_at": "2026-02-26T11:05:07.504592",
+  "total_marks": 12
+}

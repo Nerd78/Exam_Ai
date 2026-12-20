@@ -1,0 +1,10 @@
+.env
+.venv/
+.Venv/
+__pycache__/
+*.py[cod]
+.cache/
+faiss_index/
+*.pdf
+papers/*
+!papers/c9481881-3b8e-44f4-88e4-c526a03cfd81.json
